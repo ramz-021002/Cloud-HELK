@@ -31,4 +31,5 @@ For help in installation, you can visit the official [HELK](https://thehelk.com/
 ## Security / dependency status
 - PostgreSQL JDBC driver in `docker/helk-jupyter` updated from `42.2.9` to `42.7.15` (fixes multiple CVEs including CVE-2022-21724 and CVE-2024-1597). The jar is now downloaded from Maven Central and verified by SHA-1.
 - `rubyzip` in `docker/helk-logstash/plugins/Gemfile` bumped from `~> 1` to `~> 3.4` (GHSA-47m2-wp7j-p9vc, path traversal). It is a build-group gem used only to build the offline plugin packs.
+- `json` in the same Gemfile bumped from `~> 1` to `~> 2.3` (unsafe object creation, patched in 2.3.0).
 - Still outdated and worth upgrading: Elasticsearch/Logstash/Kibana `7.6.2`, Spark `2.4.5`, Kafka `2.4.1`, Nginx `1.17.9`, `elasticsearch==7.0.0` (ElastAlert), and unpinned `:latest` base images/Miniconda.
